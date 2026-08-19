@@ -1,0 +1,137 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Subscription Manager - Payments</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<div class="app">
+
+    <aside class="sidebar">
+
+        <div class="logo">
+            <div class="logo-icon">S</div>
+            <span>SubManager</span>
+        </div>
+
+        <nav>
+
+            <a href="index.html" class="nav-link">
+                <span>▣</span> Dashboard
+            </a>
+
+            <a href="subscriptions.html" class="nav-link">
+                <span>▤</span> Subscriptions
+            </a>
+
+            <a href="add-subscription.html" class="nav-link">
+                <span>＋</span> Add Subscription
+            </a>
+
+            <a href="payments.html" class="nav-link active">
+                <span>◷</span> Payments
+            </a>
+
+            <a href="profile.html" class="nav-link">
+                <span>♙</span> Profile
+            </a>
+
+        </nav>
+
+    </aside>
+
+    <main class="main-content">
+
+        <header class="topbar">
+
+            <div>
+                <h1>Payment History</h1>
+                <p>View your previous subscription payments.</p>
+            </div>
+
+        </header>
+
+        <section class="stats-grid">
+
+            <div class="stat-card">
+
+                <div class="stat-icon purple">₹</div>
+
+                <div>
+                    <span>Total Payments</span>
+                    <h2 id="paymentCount">0</h2>
+                    <small>Recorded transactions</small>
+                </div>
+
+            </div>
+
+            <div class="stat-card">
+
+                <div class="stat-icon green">✓</div>
+
+                <div>
+                    <span>Total Spent</span>
+                    <h2 id="totalPaid">₹0</h2>
+                    <small>All recorded payments</small>
+                </div>
+
+            </div>
+
+        </section>
+
+        <section class="panel">
+
+            <div class="panel-header">
+
+                <div>
+                    <h2>Transaction History</h2>
+                    <p>Your subscription payment records</p>
+                </div>
+
+                <select id="paymentFilter" onchange="renderPayments()">
+                    <option value="all">All Payments</option>
+                    <option value="Netflix">Netflix</option>
+                    <option value="Spotify">Spotify</option>
+                    <option value="Amazon Prime">Amazon Prime</option>
+                    <option value="YouTube Premium">YouTube Premium</option>
+                </select>
+
+            </div>
+
+            <div class="table-container">
+
+                <table>
+
+                    <thead>
+
+                        <tr>
+                            <th>Service</th>
+                            <th>Date</th>
+                            <th>Payment Method</th>
+                            <th>Amount</th>
+                            <th>Status</th>
+                        </tr>
+
+                    </thead>
+
+                    <tbody id="paymentTable">
+                    </tbody>
+
+                </table>
+
+            </div>
+
+        </section>
+
+    </main>
+
+</div>
+
+<script src="script.js"></script>
+
+</body>
+</html>

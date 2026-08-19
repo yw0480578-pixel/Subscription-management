@@ -1,0 +1,199 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Subscription Manager - Dashboard</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<div class="app">
+
+    <aside class="sidebar">
+        <div class="logo">
+            <div class="logo-icon">S</div>
+            <span>SubManager</span>
+        </div>
+
+        <nav>
+            <a href="index.html" class="nav-link active">
+                <span>▣</span> Dashboard
+            </a>
+
+            <a href="subscriptions.html" class="nav-link">
+                <span>▤</span> Subscriptions
+            </a>
+
+            <a href="add-subscription.html" class="nav-link">
+                <span>＋</span> Add Subscription
+            </a>
+
+            <a href="payments.html" class="nav-link">
+                <span>◷</span> Payments
+            </a>
+
+            <a href="profile.html" class="nav-link">
+                <span>♙</span> Profile
+            </a>
+        </nav>
+
+        <div class="sidebar-bottom">
+            <div class="help-box">
+                <strong>Need Help?</strong>
+                <p>Manage your subscriptions easily.</p>
+            </div>
+        </div>
+    </aside>
+
+    <main class="main-content">
+
+        <header class="topbar">
+            <div>
+                <h1>Dashboard</h1>
+                <p>Welcome back! Here's your subscription overview.</p>
+            </div>
+
+            <div class="topbar-right">
+                <button class="notification-btn">🔔</button>
+
+                <div class="user-mini">
+                    <div class="avatar">NS</div>
+                    <div>
+                        <strong>Nivi S</strong>
+                        <small>Student</small>
+                    </div>
+                </div>
+            </div>
+        </header>
+
+        <section class="stats-grid">
+
+            <div class="stat-card">
+                <div class="stat-icon purple">▤</div>
+                <div>
+                    <span>Active Subscriptions</span>
+                    <h2 id="totalSubscriptions">0</h2>
+                    <small class="positive">Currently active</small>
+                </div>
+            </div>
+
+            <div class="stat-card">
+                <div class="stat-icon blue">₹</div>
+                <div>
+                    <span>Monthly Spending</span>
+                    <h2 id="monthlySpending">₹0</h2>
+                    <small>Estimated monthly</small>
+                </div>
+            </div>
+
+            <div class="stat-card">
+                <div class="stat-icon orange">◷</div>
+                <div>
+                    <span>Upcoming Payments</span>
+                    <h2 id="upcomingPayments">0</h2>
+                    <small>Next 30 days</small>
+                </div>
+            </div>
+
+            <div class="stat-card">
+                <div class="stat-icon green">✓</div>
+                <div>
+                    <span>Yearly Spending</span>
+                    <h2 id="yearlySpending">₹0</h2>
+                    <small>Estimated yearly</small>
+                </div>
+            </div>
+
+        </section>
+
+        <section class="dashboard-grid">
+
+            <div class="panel">
+                <div class="panel-header">
+                    <div>
+                        <h2>My Subscriptions</h2>
+                        <p>Your currently active subscriptions</p>
+                    </div>
+
+                    <a href="subscriptions.html" class="view-link">View All →</a>
+                </div>
+
+                <div id="dashboardSubscriptions" class="subscription-list">
+                </div>
+            </div>
+
+            <div class="panel">
+                <div class="panel-header">
+                    <div>
+                        <h2>Upcoming Payments</h2>
+                        <p>Payments due soon</p>
+                    </div>
+                </div>
+
+                <div id="upcomingList" class="upcoming-list">
+                </div>
+            </div>
+
+        </section>
+
+        <section class="panel">
+            <div class="panel-header">
+                <div>
+                    <h2>Spending Overview</h2>
+                    <p>Your subscription spending by category</p>
+                </div>
+            </div>
+
+            <div class="category-chart">
+
+                <div class="chart-item">
+                    <div class="chart-label">
+                        <span>Entertainment</span>
+                        <strong id="entertainmentAmount">₹0</strong>
+                    </div>
+                    <div class="progress">
+                        <div id="entertainmentBar" class="progress-fill"></div>
+                    </div>
+                </div>
+
+                <div class="chart-item">
+                    <div class="chart-label">
+                        <span>Music</span>
+                        <strong id="musicAmount">₹0</strong>
+                    </div>
+                    <div class="progress">
+                        <div id="musicBar" class="progress-fill"></div>
+                    </div>
+                </div>
+
+                <div class="chart-item">
+                    <div class="chart-label">
+                        <span>Software</span>
+                        <strong id="softwareAmount">₹0</strong>
+                    </div>
+                    <div class="progress">
+                        <div id="softwareBar" class="progress-fill"></div>
+                    </div>
+                </div>
+
+                <div class="chart-item">
+                    <div class="chart-label">
+                        <span>Education</span>
+                        <strong id="educationAmount">₹0</strong>
+                    </div>
+                    <div class="progress">
+                        <div id="educationBar" class="progress-fill"></div>
+                    </div>
+                </div>
+
+            </div>
+        </section>
+
+    </main>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
